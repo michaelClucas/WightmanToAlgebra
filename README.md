@@ -6,6 +6,18 @@ stated with Wightman axioms W0–W3 (`PublicTheory.lean`), to a net of local
 *-algebras satisfying the Haag–Kastler axioms as formulated in Fewster–Rejzner,
 [Algebraic Quantum Field Theory – an introduction](https://arxiv.org/abs/1904.04051).
 
+## Main result
+
+**Paper: [`paper/note.pdf`](paper/note.pdf)** (LaTeX source [`paper/note.tex`](paper/note.tex)).
+A 3-page note stating the theorems, what they do and do not establish, and how the
+formalization was produced. Full technical summary: [`REPORT.md`](REPORT.md).
+
+In one sentence: every Wightman theory satisfying the upstream W0-W3 gives a net of local
+unital *-algebras satisfying isotony, Einstein causality and Poincaré covariance
+(`wightman_to_haagKastler`), machine-checked with only the standard axioms. The Yang-Mills
+version is conditional on the upstream `JointExistence`, and time slice is not proved
+(false in general for this net).
+
 The upstream repo is a Lake dependency pinned to commit `3456e5e`, so both
 axiom systems are stated over the same `Spacetime`, `forwardCone`,
 `spacelike` and `PoincareCoordinates`.
